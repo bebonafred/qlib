@@ -30,7 +30,7 @@ Users can easily install ``Qlib`` according to the following steps:
     .. code-block::
 
         git clone https://github.com/microsoft/qlib.git && cd qlib
-        python setup.py install
+        pip install .
 
 To known more about `installation`, please refer to `Qlib Installation <../start/installation.html>`_.
 

@@ -11,7 +11,7 @@ Installation
 =====================
 .. note::
 
-   `Qlib` supports both `Windows` and `Linux`. It's recommended to use `Qlib` in `Linux`. ``Qlib`` supports Python3, which is up to Python3.8.
+   `Qlib` supports `Windows`, `Linux`, and `macOS`. It's recommended to use `Qlib` in `Linux`. ``Qlib`` supports Python 3.8 to 3.12.
 
 Users can easily install ``Qlib`` by pip according to the following command:
 
@@ -30,7 +30,7 @@ Also, Users can install ``Qlib`` by the source code according to the following s
       $ pip install numpy
       $ pip install --upgrade cython
       $ git clone https://github.com/microsoft/qlib.git && cd qlib
-      $ python setup.py install
+      $ pip install .
 
 .. note::
    It's recommended to use anaconda/miniconda to setup the environment. ``Qlib`` needs lightgbm and pytorch packages, use pip to install them.
