@@ -10,7 +10,7 @@ benchmark: &benchmark SH000300
 data_handler_config: &data_handler_config
     start_time: 2008-01-01
     # 1min closing time is 15:00:00
-    end_time: "2020-08-01 15:00:00"
+    end_time: "2025-12-31 15:00:00"
     fit_start_time: 2008-01-01
     fit_end_time: 2014-12-31
     instruments: *market
@@ -68,7 +68,7 @@ task:
             segments:
                 train: [2008-01-01, 2014-12-31]
                 valid: [2015-01-01, 2016-12-31]
-                test: [2017-01-01, 2020-08-01]
+                test: [2017-01-01, 2025-12-31]
     record: 
         - class: SignalRecord
           module_path: qlib.workflow.record_temp

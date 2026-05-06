@@ -56,7 +56,7 @@ task:
       segments:
         train: [2007-10-30, 2016-05-27]
         valid: [2016-09-26, 2018-05-29]
-        test: [2018-09-21, 2020-06-30]
+        test: [2018-09-21, 2025-12-31]
       seq_len: 60
       horizon: 21
       num_states: *num_states
